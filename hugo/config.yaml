@@ -44,6 +44,8 @@ imaging:
 params:
   analytics:
     googlesiteVerificationTag: y8HjH28HsDJmfXel6OVWYfVTlOaM5Y0qt1sSIu4ncXo
+    neatstats:
+      SiteVerificationTag: "NeatStats:7a99a5dc5527d080"
   hideFooter: false
   showBreadCrumbs: true
   showReadingTime: true
